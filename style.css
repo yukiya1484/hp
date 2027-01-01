@@ -285,3 +285,9 @@ nav a:hover {
 .site-footer p {
   margin: 0;
 }
+/* 作品リスト全体を縦に並べる（photoが横に並ぶのを防ぐ） */
+.work-list {
+  display: flex;
+  flex-direction: column;
+  gap: 80px; /* 写真と写真の上下の余白 */
+}
