@@ -208,3 +208,80 @@ nav a:hover {
   height: auto;
   margin: 24px 0;    /* 上下の余白（中央揃えにしたい場合は 24px auto に変更） */
 }
+/* others ページ */
+.others-container {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.others-heading {
+  font-size: 13px;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #666666;
+  margin: 0 0 16px 0;
+}
+
+.others-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.others-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 16px;
+  font-family: Georgia, "Times New Roman", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-size: 14px;
+}
+
+.others-list a {
+  color: #000000;
+  text-decoration: none;
+  border-bottom: 1px solid #cccccc;
+  padding-bottom: 2px;
+}
+
+.others-list a:hover {
+  opacity: 0.5;
+}
+
+.others-note {
+  font-size: 12px;
+  color: #666666;
+}
+/* others.html のキャプションを強制的に縦並びにする */
+.work-item {
+  display: flex !important;
+  align-items: flex-end !important;
+  gap: 24px !important;
+}
+
+.work-caption {
+  display: block !important; /* flexではなく通常の縦積みに戻す */
+}
+
+.work-caption p {
+  display: block !important;
+  margin: 0 0 6px 0 !important;
+}
+/* トップページのフッター（右寄せテキスト） */
+.site-footer {
+  margin-top: 80px;
+  padding-top: 20px;
+  font-family: Georgia, "Times New Roman", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-size: 13px;
+  color: #000000;
+  text-align: right;
+}
+
+.site-footer p {
+  margin: 0;
+}
